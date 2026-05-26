@@ -1,0 +1,329 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+background-color: #2b102f ;
+   padding: 10px;
+   text-align: center;
+}
+
+header a {
+ color: white; 
+ margin: 0 25px;
+ font-weight: bold; 
+  text-decoration: none 
+}
+
+header a:hover {
+    color: #ff8fd8 ;
+
+}
+
+/* HOME */
+
+.Home {
+    height: 90vh;
+
+    background-image:
+    linear-gradient(
+        rgba(43, 16, 47, 0.7),
+        rgba(43, 16, 47, 0.7)
+    ),
+    url("static/coffee.webp");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding-left: 80px;
+}
+
+.Home div {
+    max-width: 600px;
+}
+
+.Home img {
+    display: none;
+}
+
+.Home h1 {
+    font-size: 80px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.Home h2 {
+    color: #ff8fd8;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.Home p {
+    color: white;
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.Home button {
+    background-color: #7b2cbf;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.Home button:hover {
+    background-color: #ff8fd8;
+}
+
+/* MENU + A PROPOS */
+
+.MenuApropos {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 40px;
+
+    padding: 70px 50px;
+
+    background-color: #fff0f6;
+}
+
+/* MENU */
+
+.Menu {
+    width: 58%;
+}
+
+.Menu h2 {
+    color: #7b2cbf;
+
+    font-size: 40px;
+
+    margin-bottom: 30px;
+}
+
+.Menu div {
+    display: inline-block;
+
+    width: 180px;
+
+    background-color: white;
+
+    margin: 10px;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.Menu div:hover {
+    transform: translateY(-8px);
+}
+
+.Menu img {
+    width: 100%;
+
+    height: 150px;
+
+    object-fit: cover;
+}
+
+.Menu p {
+    padding-left: 12px;
+
+    margin-top: 10px;
+
+    color: #4b2142;
+}
+
+.Menu p:last-child {
+    color: #d63384;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+/* A PROPOS */
+
+.Apropos {
+    width: 42%;
+}
+
+.AproposContent {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+.AproposTexte h2 {
+    color: #7b2cbf;
+
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+.AproposTexte p {
+    line-height: 1.8;
+
+    color: #4b2142;
+
+    margin-bottom: 15px;
+}
+
+.Apropos img {
+    width: 250px;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+
+
+.Apropos button {
+    margin-top: 20px;
+
+    background-color: #7b2cbf;
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 30px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.Apropos button:hover {
+    background-color: #ff8fd8;
+}
+
+
+
+.Contact {
+    background-color: white;
+
+    text-align: center;
+
+    padding: 70px 20px;
+}
+
+.Contact h2 {
+    color: #7b2cbf;
+
+    font-size: 40px;
+
+    margin-bottom: 30px;
+}
+
+.Contact p {
+    font-size: 18px;
+
+    color: #4b2142;
+
+    margin: 15px 0;
+}
+
+
+
+footer {
+    background-color: #2b102f;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+}
+
+
+.Reseaux {
+    margin-bottom: 20px;
+}
+
+.Reseaux i {
+    color: white;
+
+    font-size: 24px;
+
+    margin: 0 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.Reseaux i:hover {
+    color: #ff8fd8;
+
+    transform: scale(1.2);
+}
+
+
+.dark-mode .MenuApropos {
+    background-color: #1e1e1e;
+}
+
+.dark-mode .AproposTexte p {
+    color: white;
+}
+
+.dark-mode .Menu p {
+    color: white;
+}
+
+.dark-mode .Menu p:last-child {
+    color: #ff8fd8;
+}
+
+#darkModeBtn {
+   background: none;
+   border: none;
+    color: white;
+
+    cursor: pointer;
+
+    margin-left: 20px;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+#darkModeBtn:hover {
+    
+    color: #ff8fd8;
+
+    transform: scale(1.1);
+}
